@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>بطاقة تهنئة أنيقة</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/Style.css">
+</head>
+<body>
+  <div class="stars" id="stars"></div>
+  <div id="hearts"></div>
+  <canvas id="confetti-canvas"></canvas>
+  
+  <div class="container">
+    <h1>كل سنة وانت طيب</h1>
+    
+    <div class="name" id="name">أدهم</div>
+
+    <div id="cake">
+      <div id="candle"></div>
+      <div class="layer"></div>
+      <div class="layer"></div>
+      <div class="layer"></div>
+    </div>
+
+    <p id="wish">أتمنى لك عامًا مليئًا بالفرح والنجاح والسعادة و البركة! 🎂</p>
+
+    <div class="controls">
+      <button id="reset-btn">
+        <i class="fas fa-redo"></i> أعد التشغيل
+      </button>
+      <button id="music-btn">
+        <i class="fas fa-music"></i> تشغيل الموسيقى
+      </button>
+    </div>
+    
+    <div class="footer">
+      هدية خاصة من القلب ❤
+    </div>
+  </div>
+
+  <audio id="bgAudio" loop>
+    <source src="https://www.bensound.com/bensound-music/bensound-sunny.mp3" type="audio/mpeg">
+  </audio>  
+  <audio id="candleSound">
+    <source src="https://assets.mixkit.co/sfx/preview/mixkit-match-ignite-1664.mp3" type="audio/mpeg">
+  </audio>
+//<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+  <script src="Script/Script.js"></script>
+</body>
+</html>
